@@ -21,12 +21,12 @@ import OwnerController from '../controllers/ownerController.js';
 
 router.get('/lands', LandController.index)
 router.post('/lands', LandController.store)
-router.put('/lands:id', LandController.update)
-router.delete('/lands:id', LandController.destroy)
+router.put('/lands/:id', LandController.update)
+router.delete('/lands/:id', LandController.destroy)
 
 router.get('/owners', OwnerController.index)
 router.post('/owners', OwnerController.store)
-router.put('/owners:id', OwnerController.update)
-router.delete('/owners:id', OwnerController.destroy)
+router.put('/owners/:id', OwnerController.update)
+router.delete('/owners/:id', OwnerController.destroy)
 
 export default router
